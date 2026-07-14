@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "0.1.0",
+  "id": "999fea75-ce13-4019-b06d-2c58717ba29a",
+  "developer": {
+    "name": "POC Developer",
+    "websiteUrl": "https://YOUR-TUNNEL-DOMAIN",
+    "privacyUrl": "https://YOUR-TUNNEL-DOMAIN/#/privacy",
+    "termsOfUseUrl": "https://YOUR-TUNNEL-DOMAIN/#/termsofuse"
+  },
+  "name": {
+    "short": "Dataverse POC",
+    "full": "Teams + Dataverse React Proof of Concept"
+  },
+  "description": {
+    "short": "React POC tab that reads and writes Dataverse data",
+    "full": "A proof-of-concept React application surfaced as a Microsoft Teams personal tab. It initializes the Teams JS SDK for host context and connects to Microsoft Dataverse through the Dataverse Web API."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#6264A7",
+  "staticTabs": [
+    {
+      "entityId": "dataversePocTab",
+      "name": "Accounts",
+      "contentUrl": "https://YOUR-TUNNEL-DOMAIN/#/tab",
+      "websiteUrl": "https://YOUR-TUNNEL-DOMAIN/#/tab",
+      "scopes": ["personal"]
+    }
+  ],
+  "permissions": ["identity"],
+  "validDomains": ["YOUR-TUNNEL-DOMAIN"]
+}
